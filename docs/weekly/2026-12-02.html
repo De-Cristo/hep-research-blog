@@ -1,0 +1,186 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><meta name="description" content="Weekly summaries and primary-source reading guides for high-energy physics."><title>HEP weekly reading for 2 December 2026</title><link rel="stylesheet" href="editions.css"></head><body><header class="top"><a class="brand" href="index.html">HEP weekly reading · Archive</a><button id="theme" type="button">Light / dark</button></header><div class="shell"><aside class="side"><details open><summary>Browse this edition</summary><nav aria-label="In this edition"><ul><li><a href="#start-here">Start here</a></li><li><a href="#sources-and-scope">Sources and scope</a></li></ul></nav></details></aside><main class="prose"><h1>HEP weekly reading for 2 December 2026</h1><p class="edition">13 papers · Reading notes and original sources</p><h2 id="start-here">Start here</h2>
+<p>Three papers show how much the final answer can depend on what
+happens before the fit: electroweak corrections change the shape of the
+Higgs-pair mass spectrum, averaging over the sign of Drell–Yan rapidity
+removes a class of signals, and a learned likelihood can improve at the
+parameter it was built to estimate even after training has stopped.</p>
+<h2 id="precision-calculations-and-search-proposals">Precision
+calculations and search proposals</h2>
+<h3
+id="electroweak-corrections-reshape-higgs-pair-production">Electroweak
+corrections reshape Higgs-pair production</h3>
+<p>The authors calculate electroweak corrections to gluon-fusion
+Higgs-pair production in Higgs Effective Field Theory (HEFT), which lets
+several Higgs and top interactions vary independently. At the Standard
+Model point, the correction factor falls from 1.35 in the first
+Higgs-pair mass bin to 0.92 at high mass. Changing the Higgs trilinear
+coupling changes that pattern. A constant rescaling can therefore miss
+changes in the spectrum that a coupling fit uses. The calculation does
+not provide fully showered templates or a correction for associated
+single-Higgs production.</p>
+<p><strong>Reading guide:</strong> Figures 1–2 separate coupling
+dependence from changes across the mass spectrum. <a
+href="https://arxiv.org/html/2611.40356v1">Paper</a>.</p>
+<h3 id="the-sign-of-rapidity-matters-in-a-lorentz-symmetry-test">The
+sign of rapidity matters in a Lorentz-symmetry test</h3>
+<p>This neutral-current Drell–Yan calculation retains dilepton mass and
+rapidity when introducing Lorentz-violating quark interactions. Some
+terms are odd in rapidity and cancel in a symmetric sum. Binning by the
+sign of rapidity and by sidereal time, which tracks Earth’s rotation
+relative to the stars, preserves sensitivity to those terms. At 13 TeV,
+restricting the calculation to |y| ≤ 2.5 worsens projected limits on up-
+and down-quark coefficients by more than a factor of ten compared with
+the earlier rapidity-integrated projection. These are statistical
+projections, not a signal; time-dependent forward–backward efficiency
+needs experimental control.</p>
+<p><strong>Reading guide:</strong> Sections 3–4 explain the
+cancellation; Table 2 uses separate positive and negative bins. <a
+href="https://arxiv.org/html/2612.02150v1">Paper</a>.</p>
+<h3 id="interleaving-emissions-in-herwig">Interleaving emissions in
+Herwig</h3>
+<p>Herwig’s angular-ordered shower lets QCD, QED and electroweak
+emissions compete. The authors compare three kinematic reconstruction
+schemes and tune shower and cluster-hadronization parameters using
+collider data. Interleaving alone has modest effects on the
+distributions examined, while retuning improves some charged-particle
+and jet-structure comparisons. This does not establish that electroweak
+radiation is negligible in observables designed to enhance it.</p>
+<p><strong>Reading guide:</strong> Section 3.9 compares interleaving
+effects; Section 4.4 shows what changes after the tune. <a
+href="https://arxiv.org/html/2611.36403v1">Paper</a>.</p>
+<h3 id="a-generator-setup-for-three-higgs-bosons">A generator setup for
+three Higgs bosons</h3>
+<p>The authors update the GoSam–Sherpa interface so that loop-induced
+triple-Higgs amplitudes with HEFT interactions can be used with Higgs
+decays and a parton shower. They show why coupling scans should track
+distributions as well as total rates: changes to different interactions
+can populate different regions of phase space. These are generator
+predictions, not a measured triple-Higgs rate or a direct
+quartic-coupling constraint.</p>
+<p><strong>Reading guide:</strong> Section 3.1 describes validation;
+Sections 4.2–4.3 follow the prediction from on-shell Higgs bosons to
+showered decay products. <a
+href="https://arxiv.org/html/2611.36457v1">Paper</a>.</p>
+<h3 id="mapping-final-states-that-lack-an-exact-search-match">Mapping
+final states that lack an exact search match</h3>
+<p>The authors match combinations of visible objects to a catalogue of
+ATLAS, CMS and LHCb publications. They find no exact match for 570
+combinations, and give simplified-model examples for 69. The numbers are
+counts under the catalogue’s matching rules. An inclusive search can
+still constrain a nominally unmatched topology, and an unmatched
+signature need not have an observable rate.</p>
+<p><strong>Reading guide:</strong> Read Section 2 for the matching
+definition and Sections 4–5 for examples and indirect sensitivity. <a
+href="https://arxiv.org/html/2611.38131v1">Paper</a>.</p>
+<h2 id="detector-and-simulation-developments">Detector and simulation
+developments</h2>
+<h3
+id="faster-electromagnetic-transport-without-replacing-geant4-geometry">Faster
+electromagnetic transport without replacing Geant4 geometry</h3>
+<p>G4HepEm specializes electron, positron and photon transport while
+using Geant4 geometry and navigation. Electron showers run 2.1–2.2 times
+faster in sampling-calorimeter benchmarks, including a CMS HGCAL
+test-beam setup. In full-detector top-pair simulation, the reported time
+reductions are 14.1% for CMS Run 3 and 16.3% for ATLAS Run 3. These are
+timing results for specific configurations, not a universal production
+gain or evidence that every response tail agrees.</p>
+<p><strong>Reading guide:</strong> Sections 4.2–4.4 distinguish the
+test-beam and full-event tests. <a
+href="https://arxiv.org/html/2611.39772v1">Paper</a>.</p>
+<h3 id="anubis-a-proposed-second-view-of-long-lived-decays">ANUBIS: a
+proposed second view of long-lived decays</h3>
+<p>The letter of intent proposes resistive-plate chamber tracking layers
+along the ATLAS cavern ceiling and at the bases of access shafts. The
+air between the detector and the ceiling would serve as a decay volume,
+while ATLAS event information would help reject backgrounds. The
+demonstrator supplies evidence about the concept; the full-scale
+sensitivity curves are projections and do not establish operating
+performance.</p>
+<p><strong>Reading guide:</strong> Sections II and III.4 explain the
+geometry and forecast assumptions; Section VI reports demonstrator data.
+<a href="https://arxiv.org/html/2611.34882v1">Letter of intent</a>.</p>
+<h3 id="checking-timing-sensors-before-final-assembly">Checking timing
+sensors before final assembly</h3>
+<p>ATLAS uses dedicated structures fabricated with its high-granularity
+timing detector sensors to monitor the LGAD wafer process. Electrical
+tests at two sites measure features such as breakdown voltage,
+gain-layer depletion and their variation across a wafer. Some parameters
+determine wafer acceptance; others track process drift. The 32
+pre-production wafers test the procedure, not the yield or timing
+performance of the completed detector.</p>
+<p><strong>Reading guide:</strong> Sections 2.3–2.4 explain the purpose
+of the structures; Section 4 shows measured distributions and
+correlations. <a
+href="https://arxiv.org/html/2612.02004v1">Paper</a>.</p>
+<h2 id="analysis-and-machine-learning">Analysis and machine
+learning</h2>
+<h3 id="fixing-a-neural-likelihood-after-training">Fixing a neural
+likelihood after training</h3>
+<p>The proposed repair uses gradients to suggest weight changes, then
+tests candidate edits by running paired mock physics fits rather than
+ranking them by training loss alone. In a simulated CP-odd Higgs
+benchmark, all 18 networks gave a lower coupling RMSE in two
+evaluations, with mean absolute reductions of about 0.007. The mock
+datasets reuse the same underlying simulated collisions; one resampling
+reverses the average gain, and the confidence sets overcover. Better
+point estimates do not establish sharper intervals at the same
+coverage.</p>
+<p><strong>Reading guide:</strong> Section 5.4 explains edit selection;
+Sections 6.1–6.3 separate point estimates, event resampling and
+coverage. <a href="https://arxiv.org/html/2611.41264v1">Paper</a>.</p>
+<h3 id="what-a-particle-transformer-knows-about-jets">What a Particle
+Transformer knows about jets</h3>
+<p>Sparse autoencoders and controlled feature erasure show evidence that
+a kinematics-only Particle Transformer uses established jet observables.
+Under the paper’s null controls, individual latent features do not
+reproduce reliably across training seeds. Even model directions
+associated with infrared- and collinear-safe observables can respond to
+synthetic soft emissions or collinear splitting. This is a result about
+the studied tagger and tests, not its calibration in collision data.</p>
+<p><strong>Reading guide:</strong> Sections IV–VI move from feature
+reproducibility to causal tests and radiation response. <a
+href="https://arxiv.org/html/2611.35801v1">Paper</a>.</p>
+<h3 id="counting-trials-when-a-model-defines-the-search">Counting trials
+when a model defines the search</h3>
+<p>The review connects classical corrections for scanning a resonance
+mass with searches where a machine-learning model also chooses which
+regions of phase space look unusual. A fixed mass scan does not capture
+all the freedom of a learned search. The paper discusses ways to
+calibrate or limit that freedom and where open statistical and
+computational problems remain.</p>
+<p><strong>Reading guide:</strong> Section 3 introduces the classical
+problem, then Section 6 explains learned selection and implicit trials.
+<a href="https://arxiv.org/html/2611.34888v1">Review</a>.</p>
+<h3
+id="generating-jets-with-physically-constrained-flow-matching">Generating
+jets with physically constrained flow matching</h3>
+<p>JetFUEL learns to generate sets of particle momenta with a
+Lorentz-equivariant model and a flow that keeps particles on their mass
+shells. A single model generates several jet classes, with some JetNet
+metrics comparable to MPGAN and mixed results across metrics and
+classes. Kinematically valid outputs and benchmark agreement do not test
+a detector response or a rare flavour-tagging tail.</p>
+<p><strong>Reading guide:</strong> Section 2 explains the constraints;
+Table 1 compares the metrics class by class. <a
+href="https://arxiv.org/html/2611.39235v1">Paper</a>.</p>
+<h3 id="a-shared-variance-scale-in-learned-jet-representations">A shared
+variance scale in learned jet representations</h3>
+<p>Variational autoencoders give each jet both a latent mean and a set
+of latent widths. In this study the widths move together even though the
+mean coordinates correlate more weakly. With the encoders fixed, the
+common width scale responds to shifts in Pythia’s final-state shower
+coupling. This is a generator-level response, not yet an independent
+measurement of the coupling or an established improvement over
+conventional jet observables.</p>
+<p><strong>Reading guide:</strong> Section IV compares generator
+variations; Appendix D checks correlations with standard observables. <a
+href="https://arxiv.org/html/2611.35092v1">Paper</a>.</p>
+<h2 id="sources-and-scope">Sources and scope</h2>
+<p>A curated list of 13 public arXiv preprints from the week ending 2
+December 2026. Measured results, simulation benchmarks and projected
+sensitivities are described separately.</p>
+<footer class="foot"><a href="index.html">All editions</a> · <a href="https://github.com/De-Cristo/hep-research-blog/blob/master/weekly/2026-12-02.md">Markdown source</a></footer></main></div><script>
+const root=document.documentElement, anchor=document.getElementById('theme');
+try{root.dataset.theme=localStorage.getItem('hep-blog-theme')||'light'}catch(e){root.dataset.theme='light'}
+anchor.onclick=()=>{const mode=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=mode;try{localStorage.setItem('hep-blog-theme',mode)}catch(e){}}
+</script></body></html>

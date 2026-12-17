@@ -1,0 +1,210 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light"><meta name="description" content="Weekly summaries and primary-source reading guides for high-energy physics."><title>HEP weekly reading for 18 November 2026</title><link rel="stylesheet" href="editions.css"></head><body><header class="top"><a class="brand" href="index.html">HEP weekly reading · Archive</a><button id="theme" type="button">Light / dark</button></header><div class="shell"><aside class="side"><details open><summary>Browse this edition</summary><nav aria-label="In this edition"><ul><li><a href="#start-here">Start here</a></li><li><a href="#analysis-methods">Analysis methods</a></li><li><a href="#sources-and-scope">Sources and scope</a></li></ul></nav></details></aside><main class="prose"><h1>HEP weekly reading for 18 November 2026</h1><p class="edition">12 papers · Reading notes and original sources</p><h2 id="start-here">Start here</h2>
+<p>Three papers show what an inclusive number can hide. A single
+correction factor misses important changes in the recoil spectrum of
+gluon-fusion ZH production. ATLAS finds an excess in a region defined by
+charged-particle directions, but its interpretation depends on how well
+ordinary soft-QCD events are modelled. Near the neutral-pion mass, two
+measurements that look unrelated can test the same hypothetical particle
+because they cover different decay lengths.</p>
+<h2 id="precision-calculations-and-interpretations">Precision
+calculations and interpretations</h2>
+<h3
+id="gluon-fusion-zh-why-correcting-the-total-rate-is-not-enough">Gluon-fusion
+ZH: why correcting the total rate is not enough</h3>
+<p>The authors match next-to-leading-order QCD predictions for
+loop-induced gg→ZH to a parton shower, with the Z decaying to charged
+leptons or neutrinos. Caching repeated loop-amplitude calculations makes
+exact scale and PDF reweighting faster: one benchmark with 450 weights
+ran about 26 times faster. The physics comparison is more important than
+the speedup. An inclusive correction factor does not reproduce boosted
+or jet-dependent spectra in the leading-order samples tested. Learned
+reweighting helps where the source sample has adequate coverage, but
+cannot reliably replenish a severely depleted hard-recoil tail. The
+findings depend on the generation settings and are not a blanket
+assessment of every leading-order sample.</p>
+<p><strong>Reading guide:</strong> Section III.5 describes the exact
+cache. Sections VII and IX separate changes from higher-order
+corrections, theory variations and reweighting; Figure 10 shows one
+full-phase-space comparison. <a
+href="https://arxiv.org/html/2611.23020v1">Paper</a>.</p>
+<h3
+id="searching-near-the-neutral-pion-mass-without-relying-on-mass-alone">Searching
+near the neutral-pion mass without relying on mass alone</h3>
+<p>A gluon-coupled axion-like particle near the neutral-pion mass can
+mix with the pion and mimic its decay signatures. The authors use
+another distinction: the two physical states can have different
+lifetimes even when their masses are close. At high boost, a long-lived
+state can leave missing transverse momentum, while a prompt decay can
+produce two photons so close together that they can enter an
+isolated-photon measurement. The paper reinterprets ATLAS monojet and
+inclusive-photon data as complementary probes. The exclusion applies to
+the specified interaction model, detector approximations and region
+where the effective theory is valid.</p>
+<p><strong>Reading guide:</strong> Sections IV and V explain the two
+signatures. Figures 5–7 show how the constraints complement each other.
+<a href="https://arxiv.org/html/2611.21728v1">Paper</a>.</p>
+<h3 id="what-if-the-quoted-systematic-uncertainties-are-uncertain">What
+if the quoted systematic uncertainties are uncertain?</h3>
+<p>The parton distribution functions inferred from HERA data depend on
+how a fit treats systematic uncertainties. This study replaces the usual
+quadratic nuisance-parameter penalties with logarithmic ones by letting
+the quoted systematic variances themselves be uncertain. In a robustness
+test of an NNLO HERAPDF2.0 reproduction, χ² per degree of freedom
+changes from 1363/1131 to 1306/1131. PDF uncertainties widen, while
+central predictions move little. This is a useful check on the effect of
+the uncertainty model, not proof that the original tension was entirely
+experimental rather than theoretical.</p>
+<p><strong>Reading guide:</strong> Section 2 introduces the Gamma
+Variance Model. Section 4 presents the robustness test, while Section 5
+examines the interplay with the
+small-<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math>
+description. <a
+href="https://arxiv.org/html/2611.22891v1">Paper</a>.</p>
+<h2 id="experimental-results-and-detector-performance">Experimental
+results and detector performance</h2>
+<h3 id="atlas-finds-an-excess-of-low-mass-isotropic-events">ATLAS finds
+an excess of low-mass isotropic events</h3>
+<p>The first LHC search for QCD instantons uses 1.6 nb⁻¹ of low-pileup
+ATLAS data at 13 TeV. A two-output neural network looks for the more
+isotropic charged-track patterns expected from the signal. The analysis
+estimates the minimum-bias background from data, using reweighted
+simulations to account for residual correlations and quantify modelling
+uncertainty. The fit finds a 3.5σ excess, corresponding to a visible
+cross section of 2.4 ± 0.7 μb in the signal region under the tested
+template. The result does not uniquely identify instantons. The soft-QCD
+background and the signal prediction both leave room for other
+interpretations.</p>
+<p><strong>Reading guide:</strong> Figure 2 shows the fitted classifier
+distributions. Appendix B explains the background model and the
+likelihood fit. <a
+href="https://arxiv.org/html/2611.22092v1">Paper</a>.</p>
+<h3 id="how-efficiently-does-atlas-trigger-on-hadronic-tau-decays">How
+efficiently does ATLAS trigger on hadronic tau decays?</h3>
+<p>ATLAS measures the efficiency of its hadronic-tau trigger in Run 3
+data at 13.6 TeV. Above the turn-on, the plateau efficiencies of the
+single-tau triggers range from 90% to 98%. Data-to-simulation correction
+factors obtained from 2022–2023 samples range from 0.95 to 1.05, with
+uncertainties around 2–3% over a broad range of candidate transverse
+momentum. These figures describe particular trigger selections and
+candidate kinematics. They do not give the efficiency of any arbitrary
+tau analysis, and the future test chains are distinct from the
+calibrated selections.</p>
+<p><strong>Reading guide:</strong> Start with the efficiency curves and
+compare the turn-on and plateau for the trigger and offline selection of
+interest. <a href="https://arxiv.org/abs/2611.16454v1">Paper</a>.</p>
+<h3 id="atlas-compares-two-ways-to-organise-a-top-quark-eft-fit">ATLAS
+compares two ways to organise a top-quark EFT fit</h3>
+<p>Using 140 fb⁻¹ of 13 TeV data, ATLAS combines leptonic final states
+sensitive to nine processes involving top quarks. It compares broadly
+defined categories based on object counts with regions designed for
+individual production processes. The targeted regions give better
+sensitivity for most of the 33 Wilson coefficients fitted
+simultaneously. The data show no significant departure from the Standard
+Model. The useful comparison is between the analysis designs; the
+resulting bounds and correlations are specific to this set of processes
+and effective operators.</p>
+<p><strong>Reading guide:</strong> Compare the two category definitions
+before looking at their Wilson-coefficient intervals. Check which
+intervals come from the simultaneous fit. <a
+href="https://arxiv.org/abs/2611.16347v1">Paper</a>.</p>
+<h3 id="lhcb-calibrates-absolute-luminosity-by-imaging-the-beams">LHCb
+calibrates absolute luminosity by imaging the beams</h3>
+<p>LHCb reconstructs vertices from beam–gas interactions to determine
+the shapes and overlap of the colliding proton beams. The resulting
+calibration cross section for its Vertex counter is 57.61 ± 0.06 (stat)
+± 0.52 (syst) mb, or 0.91% relative precision. That is about a factor of
+two better than the earlier luminosity calibration used for
+cross-section measurements with the same dataset. Vertex resolution,
+variation between fills and the beam-profile model are among the main
+limitations. The measured cross section calibrates this particular
+counter; it is not a universal luminosity factor.</p>
+<p><strong>Reading guide:</strong> Section 5 explains how the overlap is
+obtained from the beam images. Figure 7 shows the fill-to-fill spread
+that enters the uncertainty. <a
+href="https://arxiv.org/html/2611.23013v1">Paper</a>.</p>
+<h3 id="cms-observes-a-rare-four-body-eta-decay">CMS observes a rare
+four-body eta decay</h3>
+<p>CMS observes η→μ⁺μ⁻π⁺π⁻ in 62.6 fb⁻¹ of 2022–2023 collision data. The
+analysis builds candidates from a triggered dimuon and two additional
+charged tracks, then normalises the rate to η→μ⁺μ⁻. It also improves the
+precision of the four-muon branching-fraction ratio by 44% over the
+previous measurement. The common dimuon reference is central to the
+measurement, as are the different efficiencies for reconstructing the
+two additional tracks in the four-body modes.</p>
+<p><strong>Reading guide:</strong> Figure 1 shows the signal mass fits.
+Check the candidate selections and the discussion of how assigning the
+wrong mass to the additional tracks shifts candidates away from the
+signal window. <a
+href="https://arxiv.org/html/2611.15973v1">Paper</a>.</p>
+<h3
+id="a-first-silicon-electron-multiplier-detects-minimum-ionising-particles">A
+first silicon electron multiplier detects minimum-ionising
+particles</h3>
+<p>These silicon demonstrators use an electrode geometry and applied
+voltages to create a high-field region for charge amplification, rather
+than relying on a conventional doped gain layer. Particle measurements
+establish internal gain in the prototypes, supporting the basic device
+concept. What the demonstration does not establish is whether practical
+devices can retain their gain and timing after the very high radiation
+exposure motivating the design.</p>
+<p><strong>Reading guide:</strong> Section 1.2 explains the
+amplification geometry; compare the measured particle response later in
+the paper with the simulation and electrical characterisation. <a
+href="https://arxiv.org/html/2611.20211v1">Paper</a>.</p>
+<h2 id="analysis-methods">Analysis methods</h2>
+<h3 id="when-the-lowest-likelihood-value-is-a-numerical-artifact">When
+the lowest likelihood value is a numerical artifact</h3>
+<p>An amplitude-analysis study shows two ways that numerical
+normalisation can mislead a fit. An adaptive integrator may change its
+stopping decision as fit parameters move, adding a step to what should
+be a smooth likelihood. It may also miss a narrow contribution even when
+its error estimate looks acceptable. In the authors’ simulated example,
+a change of variables resolves a narrow structure that tighter
+tolerances alone do not reliably capture. The remedy depends on the
+shape and coordinates of the problem.</p>
+<p><strong>Reading guide:</strong> Sections 3 and 4 connect the false
+minimum to numerical integration. Section 5.2 demonstrates the change of
+variables. <a href="https://arxiv.org/html/2611.19355v1">Paper</a>.</p>
+<h3 id="a-benchmark-top-tagger-meets-a-simulated-resonance-search">A
+benchmark top tagger meets a simulated resonance search</h3>
+<p>Seven taggers trained on JetClass are applied without retraining to a
+simulated boosted
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mi>′</mi><mo>→</mo><mi>t</mi><mover><mi>t</mi><mo accent="true">‾</mo></mover></mrow><annotation encoding="application/x-tex">Z&#39;\to t\bar t</annotation></semantics></math>
+search using CMS Open Data. Taggers with similar areas under the ROC
+curve differ by as much as a factor of three in the study’s
+<strong>jet-level</strong> significance estimate. Transformers perform
+well at high jet momentum, while a smaller convolutional model offers a
+cheaper inference option. The comparison illustrates why a tagger should
+be chosen at the search’s operating point, with attention to
+extrapolation and computing cost. It is not a CMS measurement or a
+general estimate of resonance reach.</p>
+<p><strong>Reading guide:</strong> Sections 5.3–5.6 cover extrapolation,
+pileup, significance and inference cost. <a
+href="https://arxiv.org/html/2611.15274v1">Paper</a>.</p>
+<h3
+id="accounting-for-resolution-without-a-convolution-in-every-likelihood-call">Accounting
+for resolution without a convolution in every likelihood call</h3>
+<p>Finite detector resolution can smear narrow structures and bias
+fitted resonance widths. This method uses paired truth and reconstructed
+simulation to evaluate ratios of a reference amplitude intensity and
+adjust the likelihood normalisation. In simulated
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>D</mi><mo>+</mo></msup><mo>→</mo><msup><mi>K</mi><mo>+</mo></msup><msup><mi>π</mi><mo>+</mo></msup><msup><mi>π</mi><mo>−</mo></msup><msup><mi>π</mi><mn>0</mn></msup></mrow><annotation encoding="application/x-tex">D^+\to K^+\pi^+\pi^-\pi^0</annotation></semantics></math>
+decays it reduces resolution-induced shifts in fitted widths without
+evaluating a response convolution for every event at every fit step. The
+result depends on the approximation and reference intensity; an analysis
+with different resonance structures or detector tails would need its own
+closure test.</p>
+<p><strong>Reading guide:</strong> Sections II and III contrast the
+exact detector-level density with the approximation. Section IV tests it
+with simulated experiments. <a
+href="https://arxiv.org/html/2611.20508v1">Paper</a>.</p>
+<h2 id="sources-and-scope">Sources and scope</h2>
+<p>This edition covers 12 new public preprints from the week ending 18
+November 2026. The links point to the versions used here. Measurements,
+simulated benchmarks and reinterpretations are identified separately so
+that results can be read in the context of what was actually tested.</p>
+<footer class="foot"><a href="index.html">All editions</a> · <a href="https://github.com/De-Cristo/hep-research-blog/blob/master/weekly/2026-11-18.md">Markdown source</a></footer></main></div><script>
+const root=document.documentElement, anchor=document.getElementById('theme');
+try{root.dataset.theme=localStorage.getItem('hep-blog-theme')||'light'}catch(e){root.dataset.theme='light'}
+anchor.onclick=()=>{const mode=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=mode;try{localStorage.setItem('hep-blog-theme',mode)}catch(e){}}
+</script></body></html>
